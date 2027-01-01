@@ -17,7 +17,7 @@
         "@babel/preset-env": "^7.29.0",
         "@babel/preset-react": "^7.28.5",
         "@furkot/webfonts-generator": "^2.0.3",
-        "@microsoft/eslint-formatter-sarif": "^3.1.0",
+        "eslint-sarif-next": "^0.1.0",
         "@types/react": "^19.2.13",
         "babel-loader": "^10.0.0",
         "babel-plugin-transform-react-remove-prop-types": "^0.4.24",
